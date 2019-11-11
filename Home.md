@@ -1,4 +1,4 @@
-[](https://github.com/mortenblaa/maya-tweener/blob/master/icons/tweener-icon.svg)
+![](https://github.com/mortenblaa/maya-tweener/blob/master/icons/tweener-icon.svg)
 
 Tweener is a tool similar to TweenMachine or aTools/animBot. It allows you to quickly create inbetweens or adjust existing keys by interpolating towards adjacent keyframes, and can speed-up your workflow when creating breakdowns and inbetweens.
 
