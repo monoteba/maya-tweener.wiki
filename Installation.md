@@ -11,7 +11,7 @@ The automatic installation may fail due to firewall permissions, in which case y
 
 Download the latest release from the [Releases](https://github.com/mortenblaa/maya-tweener/releases) page. 
 
-### 2. Copy to plug-ins folder
+### 2. Extract to the plug-ins folder
 
 Unzip the file and copy the contents to a folder named **tweener** inside your Maya's plug-ins folder.
 
@@ -23,7 +23,7 @@ Typical locations for the plug-ins folder:
 
 In some cases the plug-ins folder will not exists, in which case you can just create it.
 
-### 3. Create module file
+### 3. Create a module file
 
 Go to the **modules** folder inside your Maya preferences directory. Again, if it doesn't exist you need to create it.
 
