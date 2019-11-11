@@ -13,7 +13,7 @@ The Tweener tool can then be opened from the shelf or with the MEL command `twee
 
 ### The Tweener Window
 
-![](tweener-screenshot.png)
+[[https://github.com/mortenblaa/maya-tweener/blob/master/tweener-screenshot.png|width=50%|alt=octocat]]
 
 ### Tween Modes
 
