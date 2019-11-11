@@ -4,13 +4,6 @@ Tweener is a tool similar to TweenMachine or aTools/animBot. It allows you to qu
 
 Maya 2017 Update 3 or later.
 
-## Auto Installation
-
-Download [tweener-install.py](https://github.com/mortenblaa/maya-tweener/raw/master/tweener-install.py) and drag 
-the file into Maya's viewport. If you prefer to manually install the plug-in, refer to the **Installation** wiki page.
-
-The Tweener tool can then be opened from the shelf or with the MEL command `tweener;`
-
 ## Tool Overview
 
 ### The Window
