@@ -5,7 +5,7 @@ A hotkey can be setup in two different ways:
 1. While holding down a button (recommend).
 2. Activated at the press of a button.
 
-### Method 1
+### Option 1
 
 Press command:
 
@@ -26,6 +26,6 @@ Release command:
 
 [[https://github.com/mortenblaa/maya-tweener/blob/master/wiki/images/hotkeys.png]]
 
-### Method 2
+### Option 2
 
 Same as the "Press command" above. 
