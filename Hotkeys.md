@@ -28,4 +28,4 @@ Release command:
 
 ### Option 2
 
-Same as the "Press command" above. 
+Same as the "Press command" described above. 
