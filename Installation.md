@@ -3,7 +3,7 @@
 Download [tweener-install.py](https://github.com/mortenblaa/maya-tweener/raw/master/tweener-install.py) and drag 
 the file into Maya's viewport.
 
-The automatic installation may fail due to firewall permissions, in which case you can try the manual installation.
+The automatic installation may fail due to firewall permissions, in which case you can try the manual installation instead.
 
 ## Manual Installation
 
