@@ -13,9 +13,7 @@ The Tweener tool can then be opened from the shelf or with the MEL command `twee
 
 ### The Tweener Window
 
-<p align="center">
-<img src="tweener-screenshot.png" width="50%" height="auto">
-</p>
+![](tweener-screenshot.png)
 
 ### Tween Modes
 
