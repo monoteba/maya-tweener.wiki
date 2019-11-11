@@ -1,5 +1,0 @@
-| Icon | Name | Description |
-| :---: | :--- | :--- |
-| <img src="https://github.com/mortenblaa/maya-tweener/blob/master/icons/keyhammer.svg" width="20" height="20"> | Key Hammer | Adds a key for every attribute for any key on selected objects. The manual equivalent method would be to go to the first key and press `S`, go to the next keyframe and press `S`, go to the next keyframe and press `S` etc. for every keyframe. |
-| <img src="https://github.com/mortenblaa/maya-tweener/blob/master/icons/tick-special.svg" width="20" height="20"> | Special Tick Color | Sets the current frame, selected keys, or time range to the special keyframe tick color. |
-| <img src="https://github.com/mortenblaa/maya-tweener/blob/master/icons/tick-normal.svg" width="20" height="20"> | Normal Tick Color | Sets the current frame, selected keys, or time range to the normal keyframe tick color. |
