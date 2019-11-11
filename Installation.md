@@ -1,9 +1,9 @@
 ## Automatic Installation
 
 Download [tweener-install.py](https://github.com/mortenblaa/maya-tweener/raw/master/tweener-install.py) and drag 
-the file into Maya's viewport.
+the file into Maya's viewport. The automatic install will also ask to create a shelf button for you.
 
-You can execute the following Python commands to load the plug-in and open the tool window:
+You can execute the following Python commands to load the plug-in and open the tool window
 
 ```python
 import maya.cmds as cmds
