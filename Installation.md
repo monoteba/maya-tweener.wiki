@@ -3,6 +3,14 @@
 Download [tweener-install.py](https://github.com/mortenblaa/maya-tweener/raw/master/tweener-install.py) and drag 
 the file into Maya's viewport.
 
+You can execute the following Python commands to load the plug-in and open the tool window:
+
+```python
+import maya.cmds as cmds
+cmds.loadPlugin(tweener.py, q=True)
+cmds.tweener()
+```
+
 The automatic installation may fail due to firewall permissions, in which case you can try the manual installation instead.
 
 ## Manual Installation
