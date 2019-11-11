@@ -4,18 +4,22 @@ Tweener is a tool similar to TweenMachine or aTools/animBot. It allows you to qu
 
 Maya 2017 Update 3 or later.
 
-## Quick Start
+## Auto Installation
 
 Download [tweener-install.py](https://github.com/mortenblaa/maya-tweener/raw/master/tweener-install.py) and drag 
 the file into Maya's viewport. If you prefer to manually install the plug-in, refer to the **Installation** wiki page.
 
 The Tweener tool can then be opened from the shelf or with the MEL command `tweener;`
 
-### Tool Window
+## Tool Overview
+
+### The Window
+
+The tool window consists of the various in-between modes, additional features, presets and the slider used for favouring the pose before/after.
 
 [[https://github.com/mortenblaa/maya-tweener/blob/master/tweener-screenshot.png]]
 
-### Tween Modes
+### In-between Modes
 
 | Icon | Mode | Description |
 | :---: | :--- | :--- |
@@ -34,7 +38,7 @@ The Tweener tool can then be opened from the shelf or with the MEL command `twee
 | <img src="https://github.com/mortenblaa/maya-tweener/blob/master/icons/tick-special.svg" width="20" height="20"> | Special Tick Color | Sets the current frame, selected keys, or time range to the special keyframe tick color. |
 | <img src="https://github.com/mortenblaa/maya-tweener/blob/master/icons/tick-normal.svg" width="20" height="20"> | Normal Tick Color | Sets the current frame, selected keys, or time range to the normal keyframe tick color. |
 
-- inbetween modes
+- in-between modes
 - features
 - hotkeys
 - installation
