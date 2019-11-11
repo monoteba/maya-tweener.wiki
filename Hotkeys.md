@@ -24,6 +24,8 @@ Release command:
 3. Click the Save Runtime Command
 4. Assign the same hotkey as before, but this time set it to "On Release"
 
+[[https://github.com/mortenblaa/maya-tweener/blob/master/wiki/images/hotkeys.png]]
+
 ### Method 2
 
 Same as the "Press command" above. 
