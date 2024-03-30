@@ -1,4 +1,6 @@
-Tweener is a tool similar to TweenMachine or aTools/animBot. It allows you to quickly create inbetweens or adjust existing keys by interpolating towards adjacent keyframes, and can speed-up your workflow when creating breakdowns and inbetweens.
+Tweener is a tool similar to TweenMachine or aTools/animBot. It allows you to quickly create inbetweens or adjust
+existing keys by interpolating towards adjacent keyframes, and can speed-up your workflow when creating breakdowns and
+inbetweens.
 
 ## Requirements
 
